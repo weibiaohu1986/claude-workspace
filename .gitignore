@@ -1,0 +1,21 @@
+# Claude
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+venv/
+
+# Executables
+*.exe
+
+# Output files
+extracted_images/
+*.png
+content_stream.txt
+
+# Documents
+*.pdf
+*.docx
